@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#E1E4E8"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="860" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="210" rx="14" fill="#FFFFFF"/>
+  <rect width="860" height="210" rx="14" fill="url(#grid)"/>
+  <rect width="860" height="210" rx="14" fill="url(#accent)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="208.5" rx="13.25" stroke="#D0D7DE" stroke-width="1.5"/>
+
+  <circle cx="30" cy="28" r="5" fill="#CF222E" opacity="0.8"/>
+  <circle cx="48" cy="28" r="5" fill="#9A6700" opacity="0.8"/>
+  <circle cx="66" cy="28" r="5" fill="#1A7F37" opacity="0.8"/>
+  <text x="86" y="32" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">~/github/awaydel</text>
+
+  <text x="30" y="92" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Reyand</text>
+  <text x="184" y="92" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="500">@Awaydel</text>
+
+  <text x="30" y="128" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16">Local-first dev tools, data utilities, and clean TypeScript / Python systems.</text>
+
+  <g transform="translate(30, 154)">
+    <rect width="128" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="14" cy="14" r="4" fill="#1A7F37"/>
+    <text x="26" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">TypeScript</text>
+  </g>
+  <g transform="translate(168, 154)">
+    <rect width="98" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="14" cy="14" r="4" fill="#0969DA"/>
+    <text x="26" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Python</text>
+  </g>
+  <g transform="translate(276, 154)">
+    <rect width="84" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="14" cy="14" r="4" fill="#9A6700"/>
+    <text x="26" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Java</text>
+  </g>
+  <g transform="translate(370, 154)">
+    <rect width="132" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <circle cx="14" cy="14" r="4" fill="#0E8A96"/>
+    <text x="26" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">SQLite / DuckDB</text>
+  </g>
+
+  <g transform="translate(595, 42)">
+    <rect width="235" height="136" rx="10" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text x="16" y="28" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">$ cat status.json</text>
+    <text x="16" y="52" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">{</text>
+    <text x="28" y="72" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"focus": <tspan fill="#0A3069">"dev tools"</tspan>,</text>
+    <text x="28" y="92" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"db": <tspan fill="#0A3069">"local-first"</tspan>,</text>
+    <text x="28" y="112" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"coffee": <tspan fill="#9A6700">true</tspan></text>
+    <text x="16" y="128" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">}</text>
+  </g>
+</svg>

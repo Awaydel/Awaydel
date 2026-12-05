@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#21262D"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="860" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#161B22" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="210" rx="14" fill="#0D1117"/>
+  <rect width="860" height="210" rx="14" fill="url(#grid)"/>
+  <rect width="860" height="210" rx="14" fill="url(#accent)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="208.5" rx="13.25" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Top bar dots -->
+  <circle cx="30" cy="28" r="5" fill="#F85149" opacity="0.85"/>
+  <circle cx="48" cy="28" r="5" fill="#D29922" opacity="0.85"/>
+  <circle cx="66" cy="28" r="5" fill="#3FB950" opacity="0.85"/>
+  <text x="86" y="32" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">~/github/awaydel</text>
+
+  <!-- Main identity -->
+  <text x="30" y="92" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Reyand</text>
+  <text x="184" y="92" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="500">@Awaydel</text>
+
+  <text x="30" y="128" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16">Local-first dev tools, data utilities, and clean TypeScript / Python systems.</text>
+
+  <!-- Bottom pills -->
+  <g transform="translate(30, 154)">
+    <rect width="128" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="14" cy="14" r="4" fill="#3FB950"/>
+    <text x="26" y="18" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">TypeScript</text>
+  </g>
+  <g transform="translate(168, 154)">
+    <rect width="98" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="14" cy="14" r="4" fill="#58A6FF"/>
+    <text x="26" y="18" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Python</text>
+  </g>
+  <g transform="translate(276, 154)">
+    <rect width="84" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="14" cy="14" r="4" fill="#D29922"/>
+    <text x="26" y="18" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Java</text>
+  </g>
+  <g transform="translate(370, 154)">
+    <rect width="132" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+    <circle cx="14" cy="14" r="4" fill="#39C5CF"/>
+    <text x="26" y="18" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">SQLite / DuckDB</text>
+  </g>
+
+  <!-- Right terminal block -->
+  <g transform="translate(595, 42)">
+    <rect width="235" height="136" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="16" y="28" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">$ cat status.json</text>
+    <text x="16" y="52" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">{</text>
+    <text x="28" y="72" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"focus": <tspan fill="#A5D6FF">"dev tools"</tspan>,</text>
+    <text x="28" y="92" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"db": <tspan fill="#A5D6FF">"local-first"</tspan>,</text>
+    <text x="28" y="112" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"coffee": <tspan fill="#F2CC60">true</tspan></text>
+    <text x="16" y="128" fill="#79C0FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">}</text>
+  </g>
+</svg>
