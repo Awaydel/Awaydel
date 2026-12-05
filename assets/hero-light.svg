@@ -1,58 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" fill="none">
   <defs>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#E1E4E8"/>
+    <pattern id="hero-light-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#DCE3EA"/>
     </pattern>
-    <linearGradient id="accent" x1="0" y1="0" x2="860" y2="210" gradientUnits="userSpaceOnUse">
+    <linearGradient id="hero-light-glow" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0969DA" stop-opacity="0.08"/>
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#1A7F37" stop-opacity="0.06"/>
     </linearGradient>
+    <filter id="hero-light-shadow" x="-2%" y="-4%" width="104%" height="112%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
   </defs>
+  <rect x="3" y="2" width="894" height="224" rx="14" fill="#FFFFFF" filter="url(#hero-light-shadow)"/>
+  <rect x="3" y="2" width="894" height="224" rx="14" fill="url(#hero-light-grid)"/>
+  <rect x="3" y="2" width="894" height="224" rx="14" fill="url(#hero-light-glow)"/>
+  <rect x="3.6" y="2.6" width="892.8" height="222.8" rx="13.5" stroke="#D0D7DE" stroke-width="1.2"/>
 
-  <rect width="860" height="210" rx="14" fill="#FFFFFF"/>
-  <rect width="860" height="210" rx="14" fill="url(#grid)"/>
-  <rect width="860" height="210" rx="14" fill="url(#accent)"/>
-  <rect x="0.75" y="0.75" width="858.5" height="208.5" rx="13.25" stroke="#D0D7DE" stroke-width="1.5"/>
+  <!-- Window bar -->
+  <circle cx="38" cy="30" r="4.5" fill="#CF222E" opacity="0.85"/>
+  <circle cx="53" cy="30" r="4.5" fill="#9A6700" opacity="0.85"/>
+  <circle cx="68" cy="30" r="4.5" fill="#1A7F37" opacity="0.85"/>
+  <text x="86" y="34" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">~/github/awaydel</text>
 
-  <circle cx="30" cy="28" r="5" fill="#CF222E" opacity="0.8"/>
-  <circle cx="48" cy="28" r="5" fill="#9A6700" opacity="0.8"/>
-  <circle cx="66" cy="28" r="5" fill="#1A7F37" opacity="0.8"/>
-  <text x="86" y="32" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">~/github/awaydel</text>
+  <!-- Identity -->
+  <text x="34" y="94" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1">Reyand</text>
+  <text x="188" y="94" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="21" font-weight="600">@Awaydel</text>
 
-  <text x="30" y="92" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Reyand</text>
-  <text x="184" y="92" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="500">@Awaydel</text>
+  <!-- Tagline -->
+  <text x="34" y="132" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Local-first dev tools, SQL utilities &amp; backend systems.</text>
 
-  <text x="30" y="128" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16">Local-first dev tools, data utilities, and clean TypeScript / Python systems.</text>
-
-  <g transform="translate(30, 154)">
-    <rect width="128" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
-    <circle cx="14" cy="14" r="4" fill="#1A7F37"/>
-    <text x="26" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">TypeScript</text>
+  <!-- Language chips -->
+  <g transform="translate(34, 162)">
+    <rect width="108" height="28" rx="6" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+    <circle cx="13" cy="14" r="3.6" fill="#0969DA"/>
+    <text x="24" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">TypeScript</text>
   </g>
-  <g transform="translate(168, 154)">
-    <rect width="98" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
-    <circle cx="14" cy="14" r="4" fill="#0969DA"/>
-    <text x="26" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Python</text>
+  <g transform="translate(152, 162)">
+    <rect width="82" height="28" rx="6" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+    <circle cx="13" cy="14" r="3.6" fill="#1A7F37"/>
+    <text x="24" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Python</text>
   </g>
-  <g transform="translate(276, 154)">
-    <rect width="84" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
-    <circle cx="14" cy="14" r="4" fill="#9A6700"/>
-    <text x="26" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Java</text>
+  <g transform="translate(244, 162)">
+    <rect width="68" height="28" rx="6" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+    <circle cx="13" cy="14" r="3.6" fill="#9A6700"/>
+    <text x="24" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Java</text>
   </g>
-  <g transform="translate(370, 154)">
-    <rect width="132" height="28" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
-    <circle cx="14" cy="14" r="4" fill="#0E8A96"/>
-    <text x="26" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">SQLite / DuckDB</text>
+  <g transform="translate(322, 162)">
+    <rect width="142" height="28" rx="6" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+    <circle cx="13" cy="14" r="3.6" fill="#0E8A96"/>
+    <text x="24" y="18" fill="#1F2328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500">SQLite / DuckDB</text>
   </g>
 
-  <g transform="translate(595, 42)">
-    <rect width="235" height="136" rx="10" fill="#F6F8FA" stroke="#D0D7DE"/>
-    <text x="16" y="28" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">$ cat status.json</text>
-    <text x="16" y="52" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">{</text>
-    <text x="28" y="72" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"focus": <tspan fill="#0A3069">"dev tools"</tspan>,</text>
-    <text x="28" y="92" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"db": <tspan fill="#0A3069">"local-first"</tspan>,</text>
-    <text x="28" y="112" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">"coffee": <tspan fill="#9A6700">true</tspan></text>
-    <text x="16" y="128" fill="#0550AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">}</text>
+  <!-- Right workspace terminal -->
+  <g transform="translate(568, 26)">
+    <rect width="298" height="176" rx="10" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+    <line x1="1" y1="30" x2="297" y2="30" stroke="#E6EBF0" stroke-width="1"/>
+    <text x="16" y="19" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">zsh — workspace</text>
+    <circle cx="242" cy="15" r="3" fill="#1A7F37"/>
+    <text x="250" y="19" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">local</text>
+
+    <text x="16" y="56" fill="#1A7F37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">$ <tspan fill="#1F2328" font-weight="500">ls -1 ~/projects</tspan></text>
+    <text x="16" y="84" fill="#0969DA" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">hookjar/</text>
+    <text x="108" y="84" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">webhook proxy</text>
+    <text x="16" y="106" fill="#1A7F37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">gridline/</text>
+    <text x="108" y="106" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">browser SQL IDE</text>
+    <text x="16" y="128" fill="#9A6700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">apogee/</text>
+    <text x="108" y="128" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">IDE cockpit</text>
+    <text x="16" y="150" fill="#0E8A96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">CityPulse/</text>
+    <text x="108" y="150" fill="#57606A" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">air quality feed</text>
   </g>
 </svg>

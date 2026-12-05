@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="138" viewBox="0 0 420 138" fill="none">
+  <defs>
+    <pattern id="card-citypulse-dark-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#21262D"/>
+    </pattern>
+    <linearGradient id="card-citypulse-dark-glow" x1="0" y1="0" x2="420" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="418" height="136" rx="12" fill="#0D1117"/>
+  <rect x="1" y="1" width="418" height="136" rx="12" fill="url(#card-citypulse-dark-grid)"/>
+  <rect x="1" y="1" width="418" height="136" rx="12" fill="url(#card-citypulse-dark-glow)"/>
+  <rect x="1.6" y="1.6" width="416.8" height="134.8" rx="11.5" stroke="#30363D" stroke-width="1.2"/>
+
+  <!-- Icon + Title -->
+  <g transform="translate(20, 18)">
+    <rect width="20" height="20" rx="5.5" fill="#39C5CF" fill-opacity="0.14"/>
+    <path d="M4 10.5h2.4l1.5-3.8 2.2 6.6 1.9-4.5 1.3 1.7H16" stroke="#39C5CF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="48" y="33" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="-0.2">CityPulse</text>
+
+  <!-- External link arrow -->
+  <path d="M391 24h7v7M398 24l-7.5 7.5" stroke="#6E7681" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Description -->
+  <text x="20" y="60" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8">Real-time air quality data</text>
+  <text x="20" y="79" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8">aggregator</text>
+
+  <!-- Stack footer -->
+  <circle cx="24" cy="112" r="3.8" fill="#39C5CF"/>
+  <text x="34" y="116" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="500">TypeScript · Web</text>
+</svg>
