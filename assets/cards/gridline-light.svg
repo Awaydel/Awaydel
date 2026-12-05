@@ -28,8 +28,8 @@
   <path d="M391 24h7v7M398 24l-7.5 7.5" stroke="#6E7781" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Description -->
-  <text x="20" y="60" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8">In-browser SQL client, table profiler</text>
-  <text x="20" y="79" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8">&amp; chart builder</text>
+  <text x="20" y="60" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8">in-browser SQL client &amp; charts —</text>
+  <text x="20" y="79" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.8">zero bytes leave your tab</text>
 
   <!-- Stack footer -->
   <circle cx="24" cy="112" r="3.8" fill="#1A7F37"/>

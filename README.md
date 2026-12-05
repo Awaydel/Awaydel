@@ -6,25 +6,26 @@
   </picture>
 </p>
 
-<table align="center" width="100%">
+<table border="0" width="100%">
   <tr>
-    <td width="65%" valign="middle">
+    <td width="62%" valign="middle">
       <p>
-        I build local-first dev tools, browser SQL interfaces, and lean backend services — lately shipping in TypeScript, Python, and embedded SQL engines.
+        Building local-first utilities so I don't have to trust random cloud dashboards with my data. Mostly TypeScript, Python, and shamelessly prompting Gemini &amp; Claude at 2am.
       </p>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
-        <img alt="Core Stack: TypeScript, Python, Java, React, SQLite, DuckDB, Node.js, Docker, Linux" src="assets/stack-dark.svg" width="100%" />
+        <img alt="Languages and Survival Kit: TypeScript, Python, Gemini, Claude, SQL / DuckDB, Java, Ctrl+C / V, Docker, Git" src="assets/stack-dark.svg" width="100%" />
       </picture>
     </td>
-    <td width="35%" align="center" valign="middle">
-      <img src="assets/cat.gif" width="210" alt="typing cat" />
+    <td width="38%" align="center" valign="middle">
+      <img src="assets/alien-cat.gif" width="220" alt="alien cat dancing" /><br />
+      <sub><em>glorp · waiting for ci</em></sub>
     </td>
   </tr>
 </table>
 
-### Projects
+### stuff i built
 
 <p align="center">
   <a href="https://github.com/Awaydel/hookjar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hookjar-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/hookjar-light.svg" /><img alt="hookjar" src="assets/cards/hookjar-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/Awaydel/gridline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/gridline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/cards/gridline-light.svg" /><img alt="gridline" src="assets/cards/gridline-dark.svg" width="49%" /></picture></a>
