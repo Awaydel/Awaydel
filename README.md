@@ -6,27 +6,19 @@
   </picture>
 </p>
 
-<table border="0" width="100%">
-  <tr>
-    <td width="64%" valign="middle">
+<img align="right" width="215" src="assets/alien-cat.gif" alt="alien cat dancing" />
 
-mostly building small local-first tools and sql utilities.<br />
+mostly building small local-first tools and sql utilities.
 gemini and claude do half the typing, i spend the rest of the time fixing what they broke.
 
 | what | actual stack |
-| :--- | :--- |
+| --- | --- |
 | code | TypeScript, Python, Java, SQL |
 | ai coworkers | Gemini, Claude, aggressive Tab |
 | data | SQLite, DuckDB-Wasm |
 | ops | Docker, Linux, `git push --force-with-prayer` |
 
-  </td>
-  <td width="36%" align="center" valign="middle">
-    <img src="assets/alien-cat.gif" width="225" alt="alien cat dancing" /><br />
-    <sub>glorp</sub>
-  </td>
-  </tr>
-</table>
+<br clear="both" />
 
 ### stuff i built
 
@@ -34,3 +26,5 @@ gemini and claude do half the typing, i spend the rest of the time fixing what t
 - [gridline](https://github.com/Awaydel/gridline): browser sql client and table profiler on duckdb-wasm
 - [apogee-antigravity-manager](https://github.com/Awaydel/apogee-antigravity-manager): quota tracker and cockpit for antigravity ide
 - [CityPulse](https://github.com/Awaydel/CityPulse): air quality data aggregator
+
+> if tests pass on friday, close the laptop.
